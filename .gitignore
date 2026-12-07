@@ -1,0 +1,12 @@
+# Entorno y caché
+.venv/
+__pycache__/
+*.py[cod]
+
+# Salidas de captura
+salidas/*
+!salidas/.gitkeep
+*.npz
+
+# Sistema
+.DS_Store
